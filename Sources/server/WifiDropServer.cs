@@ -639,8 +639,8 @@ namespace DROPME.Server
 
         private static bool IsIncomingSharePath(string path)
         {
-            return string.Equals(path, "/dropme/upload", StringComparison.Ordinal) ||
-                   string.Equals(path, "/wifidrop/upload", StringComparison.Ordinal);
+            return string.Equals(path, "/dropme/upload", StringComparison.Ordinal);
+
         }
 
         private static string ReadQueryValue(string query, string key)

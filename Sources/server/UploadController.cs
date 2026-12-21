@@ -29,12 +29,12 @@ namespace DROPME.Server
         }
 
         /// <summary>
-        /// Обрабатывает PUT /dropme/upload и /wifidrop/upload и формирует JSON-ответ.
+        /// Обрабатывает PUT /dropme/upload и формирует JSON-ответ.
         /// </summary>
         public bool HandleRequest(HttpRequest request, HttpResponse response)
         {
             if (!string.Equals(request.Method, "PUT", StringComparison.Ordinal) ||
-                (request.Path != "/dropme/upload" && request.Path != "/wifidrop/upload"))
+                request.Path != "/dropme/upload")
             {
                 return false;
             }
